@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SavoraFrontend
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# savora
+Este proyecto es un aplicacion movil y web para rescate de comida proximas a vencer y esto puede ayduar a las emppresas a no tener tantas perdidas y ayudar al medio ambiente 
+>>>>>>> 750f03747336c6be814ebc8a4cdcfeae33a0bbd3
